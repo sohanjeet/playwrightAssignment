@@ -1,0 +1,17 @@
+{
+  "name": "demoqa-playwright-assignment",
+  "version": "1.0.0",
+  "description": "Playwright JS assignment: UI + API tests",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:api": "npx playwright test tests/api.spec.js",
+    "test:ui": "npx playwright test tests/ui.spec.js",
+    "show-report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.38.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
